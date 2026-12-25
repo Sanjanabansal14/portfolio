@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Your Name | Now Streaming</title>
+<meta name="description" content="Portfolio of Your Name, a full stack developer. Now streaming." />
+<meta name="theme-color" content="#0a0a0a" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- INTRO -->
+<div id="intro"><div class="mark" id="introMark">YN</div></div>
+
+<!-- WHO'S WATCHING -->
+<section id="picker" class="hidden">
+  <h1>Who's watching?</h1>
+  <div class="profiles" id="profiles"></div>
+  <p class="picker-note">Pick a profile. Each one sees a different story.</p>
+</section>
+
+<!-- SITE -->
+<div id="site" class="hidden">
+  <nav id="nav">
+    <span class="wordmark" id="logo">YOURNAME</span>
+    <button class="burger" id="burger">&#9776;</button>
+    <ul class="menu" id="menu">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#top10">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#learning">Learning</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="search" id="search">
+        <button id="searchBtn" aria-label="Search">&#128269;</button>
+        <input id="searchInput" placeholder="Titles, skills, tech..." />
+      </div>
+      <div class="nav-av" id="navAv" title="Switch profile"></div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="bg"></div><div class="grid"></div>
+    <div class="hero-inner">
+      <div>
+        <div class="badge"><b>N</b> NOW STREAMING &middot; <span id="watchAs"></span></div>
+        <h2 id="heroTitle"></h2>
+        <div class="meta"><span class="match">99% Match</span><span class="pill">2026</span><span class="pill">HD</span><span id="heroRole"></span></div>
+        <p class="desc" id="heroDesc"></p>
+        <div class="cta">
+          <a class="btn btn-play" id="playBtn" href="resume.pdf" download>&#9654; <span id="playTxt">Play Resume</span></a>
+          <button class="btn btn-info" id="infoBtn">&#9432; More Info</button>
+        </div>
+      </div>
+      <div class="code">
+        <div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>about.js</span></div>
+        <pre id="codeBox"></pre>
+      </div>
+    </div>
+  </header>
+
+  <main id="rows"></main>
+
+  <section class="contact" id="contact">
+    <h3>Ready for the next season?</h3>
+    <p>I'm open to internships, jobs and freelance work. Let's build something worth binge-watching.</p>
+    <div class="cta">
+      <a class="btn btn-play" id="mailBtn" href="#">&#9993; Send a message</a>
+      <button class="btn btn-info" id="copyBtn">Copy email</button>
+    </div>
+  </section>
+
+  <footer>
+    <div class="soc" id="soc"></div>
+    <div>&copy; <span id="yr"></span> <span id="footName"></span>. Hand-coded with HTML, CSS and JavaScript. Press <b>/</b> to search.</div>
+  </footer>
+</div>
+
+<!-- MODAL -->
+<div id="modal"><div class="mbox" id="mbox"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
